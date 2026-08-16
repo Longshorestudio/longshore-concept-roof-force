@@ -9,7 +9,7 @@
 <link rel="canonical" href="https://longshorestudio.github.io/longshore-concept-roof-force/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -39,20 +39,20 @@
 </script>
 <style>
   :root{
-    --harl:#EAE4D6;
-    --harl-deep:#D6CCB4;
-    --harl-shadow:#BFB394;
-    --panel:#F4F0E6;
-    --ink:#221E1A;
-    --ink-soft:#585146;
-    --iron:#262A26;
-    --iron-deep:#171916;
-    --iron-line:rgba(234,228,214,.14);
-    --rust:#A8532E;
-    --rust-deep:#7C3C1F;
-    --rust-soft:#C97A52;
-    --white:#FFFDF9;
-    --display:'Zilla Slab',Georgia,serif;
+    --harl:#E3E6DE;
+    --harl-deep:#C7CCBE;
+    --harl-shadow:#AEB5A2;
+    --panel:#EDF0E8;
+    --ink:#1D211B;
+    --ink-soft:#4C5347;
+    --iron:#20241D;
+    --iron-deep:#12140F;
+    --iron-line:rgba(227,230,222,.14);
+    --lead:#455B63;
+    --lead-deep:#2E3E44;
+    --lead-soft:#7D959C;
+    --white:#FBFCF9;
+    --display:'Roboto Slab',Georgia,serif;
     --body:'IBM Plex Sans',system-ui,sans-serif;
     --mono:'IBM Plex Mono',ui-monospace,monospace;
     --radius:4px;
@@ -94,28 +94,28 @@
   }
   .harl-tex.dark{
     background-image:
-      radial-gradient(circle at 12% 22%, rgba(234,228,214,.10) 0 1.6px, transparent 1.6px),
-      radial-gradient(circle at 68% 8%,  rgba(234,228,214,.08) 0 1.2px, transparent 1.2px),
-      radial-gradient(circle at 40% 55%, rgba(234,228,214,.10) 0 1.8px, transparent 1.8px),
-      radial-gradient(circle at 85% 60%, rgba(234,228,214,.08) 0 1.3px, transparent 1.3px),
-      radial-gradient(circle at 22% 82%, rgba(234,228,214,.09) 0 1.5px, transparent 1.5px),
-      radial-gradient(circle at 58% 35%, rgba(234,228,214,.07) 0 1.1px, transparent 1.1px),
-      radial-gradient(circle at 92% 30%, rgba(234,228,214,.09) 0 1.4px, transparent 1.4px),
-      radial-gradient(circle at 5% 60%,  rgba(234,228,214,.08) 0 1.2px, transparent 1.2px),
-      radial-gradient(circle at 76% 88%, rgba(234,228,214,.10) 0 1.6px, transparent 1.6px),
-      radial-gradient(circle at 33% 12%, rgba(234,228,214,.08) 0 1.3px, transparent 1.3px);
+      radial-gradient(circle at 12% 22%, rgba(227,230,222,.10) 0 1.6px, transparent 1.6px),
+      radial-gradient(circle at 68% 8%,  rgba(227,230,222,.08) 0 1.2px, transparent 1.2px),
+      radial-gradient(circle at 40% 55%, rgba(227,230,222,.10) 0 1.8px, transparent 1.8px),
+      radial-gradient(circle at 85% 60%, rgba(227,230,222,.08) 0 1.3px, transparent 1.3px),
+      radial-gradient(circle at 22% 82%, rgba(227,230,222,.09) 0 1.5px, transparent 1.5px),
+      radial-gradient(circle at 58% 35%, rgba(227,230,222,.07) 0 1.1px, transparent 1.1px),
+      radial-gradient(circle at 92% 30%, rgba(227,230,222,.09) 0 1.4px, transparent 1.4px),
+      radial-gradient(circle at 5% 60%,  rgba(227,230,222,.08) 0 1.2px, transparent 1.2px),
+      radial-gradient(circle at 76% 88%, rgba(227,230,222,.10) 0 1.6px, transparent 1.6px),
+      radial-gradient(circle at 33% 12%, rgba(227,230,222,.08) 0 1.3px, transparent 1.3px);
     background-size:64px 64px;
     background-repeat:repeat;
   }
 
   /* skip link */
   .skip-link{
-    position:absolute;left:-999px;top:0;background:var(--rust);color:var(--white);
+    position:absolute;left:-999px;top:0;background:var(--lead);color:var(--white);
     padding:12px 18px;z-index:200;border-radius:0 0 var(--radius) 0;font-family:var(--mono);font-size:14px;
   }
   .skip-link:focus{left:0;}
 
-  :focus-visible{outline:3px solid var(--rust);outline-offset:3px;}
+  :focus-visible{outline:3px solid var(--lead);outline-offset:3px;}
 
   /* ---------- header ---------- */
   header.site{
@@ -143,7 +143,7 @@
     text-decoration:none;color:var(--ink-soft);padding:6px 2px;border-bottom:2px solid transparent;
     transition:color .15s ease,border-color .15s ease;
   }
-  nav.primary a:hover{color:var(--rust);border-bottom-color:var(--rust);}
+  nav.primary a:hover{color:var(--lead);border-bottom-color:var(--lead);}
   .header-actions{display:flex;align-items:center;gap:12px;}
   .call-pill{
     display:inline-flex;align-items:center;gap:8px;
@@ -186,14 +186,14 @@
   }
   .eyebrow{
     font-family:var(--mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;
-    color:var(--rust-deep);display:flex;align-items:center;gap:10px;margin-bottom:18px;
+    color:var(--lead-deep);display:flex;align-items:center;gap:10px;margin-bottom:18px;
   }
-  .eyebrow::before{content:"";width:22px;height:2px;background:var(--rust);display:inline-block;}
+  .eyebrow::before{content:"";width:22px;height:2px;background:var(--lead);display:inline-block;}
   h1.hero-title{
     font-size:clamp(34px,6vw,58px);line-height:1.04;letter-spacing:-.01em;
   }
   h1.hero-title em{
-    font-style:normal;color:var(--rust-deep);
+    font-style:normal;color:var(--lead-deep);
   }
   .hero-sub{
     margin-top:20px;font-size:18px;color:var(--ink-soft);max-width:46ch;
@@ -208,8 +208,8 @@
     border:1px solid transparent;min-height:44px;
     transition:background .15s ease,color .15s ease,border-color .15s ease;
   }
-  .btn-primary{background:var(--rust);color:var(--white);}
-  .btn-primary:hover{background:var(--rust-deep);}
+  .btn-primary{background:var(--lead);color:var(--white);}
+  .btn-primary:hover{background:var(--lead-deep);}
   .btn-ghost{background:transparent;color:var(--ink);border-color:var(--ink);}
   .btn-ghost:hover{background:var(--ink);color:var(--white);}
   .btn svg{width:16px;height:16px;}
@@ -259,11 +259,11 @@
   .wall-copy p{margin-top:14px;color:var(--ink-soft);max-width:46ch;}
   .wall-link{
     margin-top:20px;display:inline-flex;align-items:center;gap:8px;
-    font-family:var(--mono);font-size:13px;text-decoration:none;color:var(--rust-deep);
-    border-bottom:1px solid var(--rust-deep);padding-bottom:2px;
+    font-family:var(--mono);font-size:13px;text-decoration:none;color:var(--lead-deep);
+    border-bottom:1px solid var(--lead-deep);padding-bottom:2px;
     transition:color .15s ease,border-color .15s ease;
   }
-  .wall-link:hover{color:var(--rust);border-color:var(--rust);}
+  .wall-link:hover{color:var(--lead);border-color:var(--lead);}
   .wall-link svg{width:13px;height:13px;}
   .wall-stat{
     justify-self:start;
@@ -272,7 +272,7 @@
   .wall-stat .rating{
     font-family:var(--display);font-weight:700;font-size:64px;line-height:1;color:var(--ink);
   }
-  .wall-stat .stars{color:var(--rust);font-size:20px;letter-spacing:3px;margin-top:6px;}
+  .wall-stat .stars{color:var(--lead);font-size:20px;letter-spacing:3px;margin-top:6px;}
   .wall-stat .count{font-family:var(--mono);font-size:14px;color:var(--ink-soft);margin-top:8px;}
 
   /* ---------- heritage strip ---------- */
@@ -286,8 +286,8 @@
   @media (min-width:760px){
     .heritage-row{grid-template-columns:repeat(4,1fr);gap:20px;}
   }
-  .heritage-item{border-top:2px solid var(--rust);padding-top:14px;}
-  .heritage-item .yr{font-family:var(--mono);font-size:13px;color:var(--rust-soft);letter-spacing:.04em;}
+  .heritage-item{border-top:2px solid var(--lead);padding-top:14px;}
+  .heritage-item .yr{font-family:var(--mono);font-size:13px;color:var(--lead-soft);letter-spacing:.04em;}
   .heritage-item p{margin-top:8px;font-size:15px;color:rgba(255,253,249,.88);}
 
   /* ---------- services (interleaved rows) ---------- */
@@ -300,7 +300,7 @@
     .service-row{grid-template-columns:180px 1fr auto;gap:28px;align-items:center;}
   }
   .service-row .num{
-    font-family:var(--mono);font-size:13px;color:var(--rust-deep);
+    font-family:var(--mono);font-size:13px;color:var(--lead-deep);
   }
   .service-row h3{font-size:21px;}
   .service-row p{color:var(--ink-soft);margin-top:6px;max-width:52ch;font-size:15.5px;}
@@ -363,7 +363,7 @@
     color:rgba(255,253,249,.55);margin-bottom:12px;font-weight:500;
   }
   .footer-grid a{text-decoration:none;color:rgba(255,253,249,.86);}
-  .footer-grid a:hover{color:var(--rust-soft);}
+  .footer-grid a:hover{color:var(--lead-soft);}
   .footer-grid p{color:rgba(255,253,249,.72);}
   .footer-grid ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;}
   .footer-note{
@@ -371,11 +371,6 @@
     font-size:12.5px;color:rgba(255,253,249,.5);line-height:1.6;
   }
   .footer-note strong{color:rgba(255,253,249,.72);}
-
-  @media (prefers-reduced-motion:no-preference){
-    .fleck-in{animation:fleckIn .5s ease-out both;}
-  }
-  @keyframes fleckIn{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:translateY(0);}}
 </style>
 </head>
 <body>
@@ -385,7 +380,7 @@
   <div class="wrap nav-row">
     <a class="brand" href="#top">
       <span class="mark" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#EAE4D6" stroke-width="1.8"><path d="M3 12 12 4l9 8"/><path d="M5 11v8h14v-8"/><path d="M10 19v-5h4v5"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="#E3E6DE" stroke-width="1.8"><path d="M3 12 12 4l9 8"/><path d="M5 11v8h14v-8"/><path d="M10 19v-5h4v5"/></svg>
       </span>
       Roof Force
     </a>
@@ -428,7 +423,7 @@
       <div>
         <p class="eyebrow">Burntisland &amp; Fife · Roofing &amp; Roughcasting</p>
         <h1 class="hero-title">Twenty-odd years on Fife roofs, <em>done right often enough</em> that it shows.</h1>
-        <p class="hero-sub">Slate, roughcasting, leadwork and flat roofing from a two-man outfit that's been trading since 2002 — this is a concept for what the site could look like if it worked as hard as the reputation.</p>
+        <p class="hero-sub">Slate, roughcasting, leadwork and flat roofing from a two-man outfit that's been trading in Fife since 2002.</p>
         <div class="hero-ctas">
           <a class="btn btn-primary" href="#contact">
             Get a quote
@@ -443,32 +438,6 @@
         <p class="rating-label">81 reviews · Fife Trusted Trader</p>
         <div class="divider"></div>
         <p class="since">Trusted Trader member since <b>2013</b><br>Trading since <b>2002</b></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- TRUST WALL -->
-  <section class="trust-wall" id="trust" aria-labelledby="trust-h">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">The Trust Wall</p>
-        <h2 id="trust-h">Eighty-one five-star jobs, built up like a good coat of harl.</h2>
-        <p>Roughcasting goes on in layers — each one protecting the last. A reputation works the same way. Roof Force has been laying both down since 2002; this is what it looks like when the reviews get put where people can actually see them.</p>
-      </div>
-      <div class="wall-panel harl-tex">
-        <div class="wall-copy">
-          <h3>Verified on Fife Trusted Trader, not written by us.</h3>
-          <p>Every review is checked by Fife Trading Standards before it's published — not a testimonial pulled off an email and pasted onto a page. That's the difference between "trust us" and something you can actually go and check.</p>
-          <a class="wall-link" href="https://www.trustedtrader.scot/Fife/Roof-Force-Ltd-0000437.html" target="_blank" rel="noopener">
-            Read the verified reviews on Fife Trusted Trader
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg>
-          </a>
-        </div>
-        <div class="wall-stat">
-          <div class="rating">5.0</div>
-          <div class="stars" aria-hidden="true">★★★★★</div>
-          <p class="count">81 verified reviews</p>
-        </div>
       </div>
     </div>
   </section>
@@ -497,6 +466,32 @@
     </div>
   </section>
 
+  <!-- TRUST WALL -->
+  <section class="trust-wall" id="trust" aria-labelledby="trust-h">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">The Trust Wall</p>
+        <h2 id="trust-h">Eighty-one jobs. Not one under five stars.</h2>
+        <p>A harl job is only as good as its worst coat — miss one patch and the whole wall shows it eventually. Roof Force hasn't missed one yet: eighty-one reviews on Fife Trusted Trader, all of them five stars, going back to 2013.</p>
+      </div>
+      <div class="wall-panel harl-tex">
+        <div class="wall-copy">
+          <h3>Every review is checked before it's published.</h3>
+          <p>Fife Trading Standards vets each one — it isn't a testimonial pulled off an email and pasted onto a page. That means it's something a homeowner can go and check for themselves before they ever pick up the phone.</p>
+          <a class="wall-link" href="https://www.trustedtrader.scot/Fife/Roof-Force-Ltd-0000437.html" target="_blank" rel="noopener">
+            Read the verified reviews on Fife Trusted Trader
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+        <div class="wall-stat">
+          <div class="rating">5.0</div>
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p class="count">81 verified reviews</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- SERVICES -->
   <section id="services" aria-labelledby="services-h">
     <div class="wrap">
@@ -507,7 +502,7 @@
       </div>
       <div class="services-list">
         <div class="service-row">
-          <p class="num">01</p>
+          <p class="num">SLT</p>
           <div>
             <h3>Slate &amp; Tile Roofing</h3>
             <p>Full re-roofs and repairs in natural slate and tile, including new-build roofing.</p>
@@ -515,7 +510,7 @@
           <span class="service-swatch harl-tex" style="background:var(--harl-deep);" role="img" aria-label="Slate roofing texture swatch"></span>
         </div>
         <div class="service-row">
-          <p class="num">02</p>
+          <p class="num">HRL</p>
           <div>
             <h3>Roughcasting &amp; Harling</h3>
             <p>Traditional wet-dash render, applied and finished by hand for East Coast weather.</p>
@@ -523,7 +518,7 @@
           <span class="service-swatch harl-tex" style="background:var(--harl);border:2px solid var(--harl-shadow);box-shadow:inset 0 0 0 1px var(--white);" role="img" aria-label="Roughcast render texture swatch"></span>
         </div>
         <div class="service-row">
-          <p class="num">03</p>
+          <p class="num">LED</p>
           <div>
             <h3>Leadwork</h3>
             <p>Flashings, valleys and dressed lead detailing, soldered and formed on site.</p>
@@ -531,7 +526,7 @@
           <span class="service-swatch" style="background:linear-gradient(135deg,#8A9088,#5C625B);" role="img" aria-label="Lead grey swatch"></span>
         </div>
         <div class="service-row">
-          <p class="num">04</p>
+          <p class="num">EPD</p>
           <div>
             <h3>Flat Roofing (Firestone EPDM)</h3>
             <p>Firestone-trained rubber membrane installation for flat and low-pitch roofs.</p>
@@ -539,15 +534,15 @@
           <span class="service-swatch" style="background:linear-gradient(135deg,#2E2B26,#171512);" role="img" aria-label="Rubber membrane dark swatch"></span>
         </div>
         <div class="service-row">
-          <p class="num">05</p>
+          <p class="num">IRN</p>
           <div>
             <h3>Cast-Iron Guttering &amp; Fascias</h3>
             <p>Cast-iron guttering repair and replacement, plus UPVC fascias and soffits.</p>
           </div>
-          <span class="service-swatch" style="background:linear-gradient(135deg,var(--rust-soft),var(--rust-deep));" role="img" aria-label="Weathered iron rust swatch"></span>
+          <span class="service-swatch" style="background:linear-gradient(135deg,#B4623C,#6E3618);" role="img" aria-label="Weathered cast-iron rust patina swatch"></span>
         </div>
         <div class="service-row">
-          <p class="num">06</p>
+          <p class="num">CHM</p>
           <div>
             <h3>Chimneys &amp; Solar</h3>
             <p>Chimney repair and removal, roof windows, and solar panel installation.</p>
@@ -586,7 +581,7 @@
           </figcaption>
         </figure>
         <figure class="gallery-card">
-          <div class="gallery-thumb" style="background:linear-gradient(135deg,var(--rust-soft),var(--rust-deep));">
+          <div class="gallery-thumb" style="background:linear-gradient(135deg,var(--lead-soft),var(--lead-deep));">
             <span class="ph-label">Placeholder photo</span>
           </div>
           <figcaption class="gallery-caption">
@@ -638,8 +633,8 @@
           <p>Roof Force is based at Inchgarvie Avenue in Burntisland and takes on roofing and roughcasting work throughout Fife — domestic and commercial, from single repairs to full re-roofs.</p>
         </div>
         <div>
-          <h3>Same-day response where it counts</h3>
-          <p>Reviewers consistently mention how quickly Roof Force turns up for a leak or storm-damage call — that responsiveness is one of the clearest threads running through the Trusted Trader history.</p>
+          <h3>Same person, every time</h3>
+          <p>Lee Douglas has been the one taking the call and doing the work since 2002 — twenty-plus years without handing the business off to a call centre or a rotating crew.</p>
         </div>
       </div>
     </div>
